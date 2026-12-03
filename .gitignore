@@ -10,3 +10,6 @@ coverage/
 test-results-organisations/
 
 .data/
+
+# Local Impeccable skill installation
+/.agents/skills/impeccable/
